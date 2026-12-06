@@ -1,0 +1,11 @@
+torch==2.6
+norse==1.1.0
+tensorboard==2.16.2
+tqdm==4.67.1
+pandas==2.2.1
+numpy==1.26.4
+matplotlib==3.8.3
+scipy==1.12.0
+tonic==1.4.3
+recordclass==0.21.1
+datasets==3.1.0
